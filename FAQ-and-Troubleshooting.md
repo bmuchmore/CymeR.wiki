@@ -14,5 +14,9 @@ Once installed, just right-click your file of interest, and you will see an opti
 See the following to change this default behaviour in Ubuntu:  
 https://forums.opensuse.org/showthread.php/488797-Where-are-Preferences-settings-in-Nautilus  
 
+**KNIME keeps throwing a "Execute failed: Java heap space" error or some other sort of memory related error**  
+
+Under "7 - Miscellaneous", open the function "Open KNIME preferences file", and run the "Open text file node". This will automatically open up the KNIME preferences file. Find the line with "-Xmx1024m" (no quotes) and change it to whatever you want. For example, "-Xmx2024m" would double KNIME's available memory to two gigabytes. This could also be written as "-Xmx2G".  
+
 
 
