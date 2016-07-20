@@ -18,5 +18,9 @@ https://forums.opensuse.org/showthread.php/488797-Where-are-Preferences-settings
 
 Under "7 - Miscellaneous", open the function "Open KNIME preferences file", and run the "Open text file node". This will automatically open up the KNIME preferences file. Find the line with "-Xmx1024m" (no quotes) and change it to whatever you want. For example, "-Xmx2024m" would double KNIME's available memory to two gigabytes. This could also be written as "-Xmx2G".  
 
+**How do I enter a CymeR node to see the underlying code and workflow?**  
+
+The easiest way is to hold "Ctrl" and double-click the node.  
+
 
 
