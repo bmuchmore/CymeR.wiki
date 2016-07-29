@@ -1,6 +1,6 @@
 **Do I need an internet connection to run CymeR?**  
 
-To install CymeR, you need an internet connection. To run CymeR though, you mayor may not need an internet connection. While testing, I have found that Docker will not always start if there is not initially an internet connection. Please let me know if this is happening to you.  
+To install CymeR, you need an internet connection. To run CymeR though, you may or may not need an internet connection. While testing, I have found that Docker will not always start if there is not initially an internet connection. Please let me know if this is happening to you.  
 
 **I am trying to run CymeR on Windows, and it looks like I will need to try and install it manually. How do I open ".sh" files to edit?**  
 
